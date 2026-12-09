@@ -35,13 +35,14 @@ Pair it with [Studio Pages Kit](https://github.com/Magna-CMS/Magna-Theme-Studio-
 |---|---|
 | ![Project page](art/02-project.png) | ![Mobile](art/04-mobile.png) |
 
-## Install
+## How to install
 
-**From the marketplace:** in your Magna admin go to **Themes → Browse marketplace**, find **Studio** and choose **Get & install** (it is free; you need a connected Magna Account). It is added to your Magna Account and installed in one step.
+1. In your Magna admin panel, open **System > Themes** and switch to the Browse marketplace tab. A connected Magna Account (**System > Magna Account**) is required, because free themes are added to it.
+2. Find Studio. Tick **Include demo content** to get the Fieldwork starter site (Home, three project pages, About, Contact), then choose **Get & install**.
+3. Studio appears on the Installed tab. Choose **Activate**. The home page's "Selected work" Loop lists your latest pages as a plain list until you also install Studio Pages Kit.
+4. Change the accent and other tokens in the page builder's Design panel; replace the project pages with your own case studies in Magna Pages.
 
-**From a zip:** download the release zip from GitHub and upload it with **Themes → Upload theme**.
-
-Then activate it under **Themes → Installed**.
+Magna Pages 0.9 or later must be installed first (**System > Plugins > Add New Plugin**). Documentation: this README.
 
 ## Requirements
 
