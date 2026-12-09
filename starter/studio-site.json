@@ -1,0 +1,478 @@
+{
+    "format": "magna-site-kit",
+    "version": 1,
+    "pages": [
+        {
+            "title": "Riverside Museum identity",
+            "slug": "riverside-museum",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "A flexible identity for a city museum and its three galleries.",
+            "blocks_data": [
+                {
+                    "id": "studio-sec-49",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-48",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-47",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "split",
+                                        "headline": "Riverside Museum identity",
+                                        "subheadline": "A flexible identity for a city museum and its three galleries."
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "studio-sec-54",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-52",
+                            "span": 8,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-50",
+                                    "block": "text",
+                                    "settings": {},
+                                    "data": {
+                                        "body": "<p>This is a demo project page from the Studio theme. Replace it with your own case study: the brief, what you made and what happened next.</p><blockquote>Write about the decisions, not just the deliverables.</blockquote>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "id": "studio-col-53",
+                            "span": 4,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-51",
+                                    "block": "button",
+                                    "settings": {},
+                                    "data": {
+                                        "label": "All work",
+                                        "url": "/#work",
+                                        "style": "outline"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Annual report for Northwind Trust",
+            "slug": "northwind-report",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "A 96-page report designed to be read, not just filed.",
+            "blocks_data": [
+                {
+                    "id": "studio-sec-57",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-56",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-55",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "split",
+                                        "headline": "Annual report for Northwind Trust",
+                                        "subheadline": "A 96-page report designed to be read, not just filed."
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "studio-sec-62",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-60",
+                            "span": 8,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-58",
+                                    "block": "text",
+                                    "settings": {},
+                                    "data": {
+                                        "body": "<p>This is a demo project page from the Studio theme. Replace it with your own case study: the brief, what you made and what happened next.</p><blockquote>Write about the decisions, not just the deliverables.</blockquote>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "id": "studio-col-61",
+                            "span": 4,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-59",
+                                    "block": "button",
+                                    "settings": {},
+                                    "data": {
+                                        "label": "All work",
+                                        "url": "/#work",
+                                        "style": "outline"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Café Lumen website",
+            "slug": "cafe-lumen",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "A small site the café team updates themselves.",
+            "blocks_data": [
+                {
+                    "id": "studio-sec-65",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-64",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-63",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "split",
+                                        "headline": "Café Lumen website",
+                                        "subheadline": "A small site the café team updates themselves."
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "studio-sec-70",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-68",
+                            "span": 8,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-66",
+                                    "block": "text",
+                                    "settings": {},
+                                    "data": {
+                                        "body": "<p>This is a demo project page from the Studio theme. Replace it with your own case study: the brief, what you made and what happened next.</p><blockquote>Write about the decisions, not just the deliverables.</blockquote>"
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "id": "studio-col-69",
+                            "span": 4,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-67",
+                                    "block": "button",
+                                    "settings": {},
+                                    "data": {
+                                        "label": "All work",
+                                        "url": "/#work",
+                                        "style": "outline"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Home",
+            "slug": "home",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "Fieldwork — an independent design studio.",
+            "blocks_data": [
+                {
+                    "id": "studio-sec-36",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-35",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-34",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "split",
+                                        "headline": "We design brands that people remember",
+                                        "subheadline": "Fieldwork is a small studio working on identity, editorial and web projects for cultural organisations and independent businesses.",
+                                        "cta_primary_label": "See the work",
+                                        "cta_primary_url": "/#work",
+                                        "cta_secondary_label": "Start a project",
+                                        "cta_secondary_url": "/contact"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "studio-sec-40",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-39",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-37",
+                                    "block": "heading",
+                                    "settings": {},
+                                    "data": {
+                                        "level": "h2",
+                                        "text": "What we do",
+                                        "align": "left"
+                                    }
+                                },
+                                {
+                                    "id": "studio-blk-38",
+                                    "block": "features",
+                                    "settings": {},
+                                    "data": {
+                                        "items": "[{\"title\": \"Identity\", \"description\": \"Names, marks and the systems that hold them together across print and screen.\"}, {\"title\": \"Editorial\", \"description\": \"Books, reports and magazines, from grid to press check.\"}, {\"title\": \"Web\", \"description\": \"Sites that carry the identity through, built to be edited by the people who run them.\"}]"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "studio-sec-43",
+                    "type": "section",
+                    "settings": {
+                        "anchor": "work"
+                    },
+                    "columns": [
+                        {
+                            "id": "studio-col-42",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-41",
+                                    "block": "loop",
+                                    "settings": {},
+                                    "data": {
+                                        "heading": "Selected work",
+                                        "source": "pages.latest",
+                                        "limit": 3,
+                                        "pagination": "none"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "studio-sec-46",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-45",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-44",
+                                    "block": "cta",
+                                    "settings": {},
+                                    "data": {
+                                        "headline": "Have a project in mind?",
+                                        "body": "We take on a handful of new projects each season.",
+                                        "button_primary_label": "Start a project",
+                                        "button_primary_url": "/contact"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "About",
+            "slug": "about",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "About the studio.",
+            "blocks_data": [
+                {
+                    "id": "studio-sec-73",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-72",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-71",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "split",
+                                        "headline": "A studio of four",
+                                        "subheadline": "Designers and one developer, working from a shared room above a bakery."
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "studio-sec-76",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-75",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-74",
+                                    "block": "faq",
+                                    "settings": {},
+                                    "data": {
+                                        "items": [
+                                            {
+                                                "question": "How long does a project take?",
+                                                "answer": "Most identity projects run eight to twelve weeks."
+                                            },
+                                            {
+                                                "question": "Do you work with clients abroad?",
+                                                "answer": "Yes. Most of our conversations happen on calls anyway."
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Contact",
+            "slug": "contact",
+            "status": "published",
+            "meta_title": "",
+            "meta_description": "Start a project.",
+            "blocks_data": [
+                {
+                    "id": "studio-sec-79",
+                    "type": "section",
+                    "settings": {},
+                    "columns": [
+                        {
+                            "id": "studio-col-78",
+                            "span": 12,
+                            "settings": {},
+                            "blocks": [
+                                {
+                                    "id": "studio-blk-77",
+                                    "block": "hero",
+                                    "settings": {},
+                                    "data": {
+                                        "layout": "centered",
+                                        "headline": "Start a project",
+                                        "subheadline": "Write to hello@example.com with a few lines about what you have in mind."
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "templates": [],
+    "menus": [
+        {
+            "handle": "primary",
+            "name": "Primary navigation",
+            "tree": [
+                {
+                    "label": "Work",
+                    "type": "url",
+                    "url": "/#work",
+                    "target": "",
+                    "settings": {},
+                    "children": []
+                },
+                {
+                    "label": "About",
+                    "type": "page",
+                    "page_slug": "about",
+                    "url": "",
+                    "target": "",
+                    "settings": {},
+                    "children": []
+                },
+                {
+                    "label": "Contact",
+                    "type": "page",
+                    "page_slug": "contact",
+                    "url": "",
+                    "target": "",
+                    "settings": {},
+                    "children": []
+                }
+            ]
+        }
+    ],
+    "settings": {
+        "home_page_slug": "home"
+    }
+}

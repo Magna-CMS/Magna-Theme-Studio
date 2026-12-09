@@ -1,0 +1,36 @@
+{
+    "name": "magna-cms/theme-studio",
+    "description": "A dark portfolio theme for Magna Pages: serif display headings, an amber accent, square uppercase buttons, numbered feature lists and generous spacing. For studios, agencies and personal sites. No JavaScript.",
+    "type": "magna-theme",
+    "keywords": [
+        "magna",
+        "magna-cms",
+        "magna-theme",
+        "theme",
+        "magna-pages",
+        "portfolio",
+        "agency",
+        "dark"
+    ],
+    "homepage": "https://github.com/Magna-CMS/Magna-Theme-Studio",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Magna Team",
+            "email": "jishnurajm@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Magna-CMS/Magna-Theme-Studio/issues",
+        "source": "https://github.com/Magna-CMS/Magna-Theme-Studio"
+    },
+    "require": {
+        "php": "^8.3"
+    },
+    "extra": {
+        "magna": {
+            "manifest": "theme.json"
+        }
+    }
+}
